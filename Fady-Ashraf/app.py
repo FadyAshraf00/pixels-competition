@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import streamlit as st
 import pandas as pd
 import joblib
@@ -5,12 +7,14 @@ import joblib
 # -----------------------------------------------------------------------------
 # 1. Load the Exported Assets
 # -----------------------------------------------------------------------------
+BASE_DIR = Path(__file__).parent
+
 @st.cache_resource
 def load_assets():
-    model = joblib.load('rf_model.pkl')
-    rob_scaler = joblib.load('rob_scaler.pkl')
-    minmax_scaler = joblib.load('minmax_scaler.pkl')
-    model_columns = joblib.load('model_columns.pkl')
+    model = joblib.load(BASE_DIR / 'rf_model.pkl')
+    rob_scaler = joblib.load(BASE_DIR / 'rob_scaler.pkl')
+    minmax_scaler = joblib.load(BASE_DIR / 'minmax_scaler.pkl')
+    model_columns = joblib.load(BASE_DIR / 'model_columns.pkl')
     return model, rob_scaler, minmax_scaler, model_columns
 
 model, rob_scaler, minmax_scaler, model_columns = load_assets()

@@ -12,11 +12,10 @@ A machine learning project that predicts whether a student will **Dropout**, rem
 
 ```bash
 pip install -r requirements.txt
-cd Fady-Ashraf
-streamlit run app.py
+streamlit run Fady-Ashraf/app.py
 ```
 
-Run the app from inside `Fady-Ashraf/`, because it loads the model files from the current folder.
+On Streamlit Community Cloud, set the main file path to `Fady-Ashraf/app.py`.
 
 ## Project structure
 
