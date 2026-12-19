@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# Competition documents and an empty notebook
+*.pdf
+/code.ipynb
