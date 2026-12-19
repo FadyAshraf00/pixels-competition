@@ -12,17 +12,16 @@ A machine learning project that predicts whether a student will **Dropout**, rem
 
 ```bash
 pip install -r requirements.txt
-streamlit run Fady-Ashraf/app.py
+streamlit run src/app.py
 ```
 
-On Streamlit Community Cloud, set the main file path to `Fady-Ashraf/app.py`.
+On Streamlit Community Cloud, set the main file path to `src/app.py`.
 
 ## Project structure
 
 | Path | Description |
 | --- | --- |
-| `Fady-Ashraf/app.py` | Streamlit app |
-| `Fady-Ashraf/fady-ashraf.ipynb` | Data cleaning and model training |
-| `Fady-Ashraf/*.pkl` | Trained model, scalers and column list |
+| `src/app.py` | Streamlit app |
+| `src/fady-ashraf.ipynb` | Data cleaning and model training |
+| `src/*.pkl` | Trained model, scalers and column list |
 | `train.csv`, `test.csv` | Competition data |
-| `submission*.csv` | Prediction submissions |

@@ -7,3 +7,6 @@ venv/
 # Competition documents and an empty notebook
 *.pdf
 /code.ipynb
+
+# Prediction submissions
+submission*.csv
